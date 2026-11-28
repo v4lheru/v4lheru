@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:d97757&height=200&section=header&text=Uros%20Pesic&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Applied%20AI%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Uros Pesic, Applied AI Engineer" />
 
-<a href="https://github.com/v4lheru"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Multi-agent+orchestration;Retrieval-augmented+generation+(RAG);LLM+evaluation+and+backtesting;MCP+servers+and+tool+use;Production+AI%2C+measured+end+to+end" alt="Multi-agent orchestration, RAG, LLM evaluation, MCP servers, production AI" /></a>
+<a href="https://github.com/v4lheru"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Building+Syntunia%3A+fine-tuning+made+simple;Multi-agent+orchestration;Retrieval-augmented+generation+(RAG);LLM+evaluation+and+backtesting;MCP+servers+and+tool+use;Production+AI%2C+measured+end+to+end" alt="Multi-agent orchestration, RAG, LLM evaluation, MCP servers, production AI" /></a>
 
 <p>
   <a href="https://doyoueven.ai"><img src="https://img.shields.io/badge/doyoueven.ai-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -21,6 +21,31 @@ I measure before I trust. Every system I ship comes with its own evals, backtest
 
 > [!TIP]
 > On one matching problem, a plain rule found the right record **71%** of the time at zero cost. An LLM found it **47%** of the time. So the rule does the work, and the model only settles the close calls.
+
+## 🚀 Currently building: Syntunia
+
+<table>
+<tr>
+<td>
+
+**[Syntunia](https://syntunia.com)** is a platform for building your own fine-tuned models: synthetic data generation, fine-tuning, evaluation and inference in one place, built on the open-source [Synaptic Tuner](https://github.com/ProfSynapse/Synaptic-Tuner) engine. Run it in the cloud on GPU credits, or fully local and free as a desktop app.
+
+- One React + TypeScript interface shipped to both web and a **Tauri** desktop app
+- Node/TypeScript control plane with a **custom agent runtime** that drives the engine
+- Serverless GPU training and inference, with a managed fallback provider
+- Supabase Postgres with every read and write going through the API, and an append-only credit ledger
+
+<img src="https://img.shields.io/badge/status-pre--launch-6d28d9?style=flat-square" alt="Status: pre-launch" />
+<img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+
+</td>
+</tr>
+</table>
 
 ## How I build AI systems
 
