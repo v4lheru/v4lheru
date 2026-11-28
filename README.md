@@ -1,172 +1,185 @@
-# Hi there, I'm Uros Pesic! 👋
+<div align="center">
 
-**AI Workflow Architect | Automation Engineer | Builder**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6d28d9,100:d97757&height=200&section=header&text=Uros%20Pesic&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Applied%20AI%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Uros Pesic, Applied AI Engineer" />
 
-> I build things that solve problems - whether that's full-stack applications, automation systems, or AI-powered workflows. Not a traditional software engineer, but I ship production code daily using Claude Code, n8n, Supabase, and whatever else gets the job done. Currently at Semrush architecting AI workflows.
+<a href="https://github.com/v4lheru"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Multi-agent+orchestration;Retrieval-augmented+generation+(RAG);LLM+evaluation+and+backtesting;MCP+servers+and+tool+use;Production+AI%2C+measured+end+to+end" alt="Multi-agent orchestration, RAG, LLM evaluation, MCP servers, production AI" /></a>
 
----
+<p>
+  <a href="https://doyoueven.ai"><img src="https://img.shields.io/badge/doyoueven.ai-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/pesicuros"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pesic.uros@yahoo.com"><img src="https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=v4lheru&style=for-the-badge&color=d97757&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-## 🚀 Profile
+</div>
 
-Started in technical support, moved through business analysis, and now I design and build solutions at scale. When generative AI emerged, I went deep—prompt engineering, workflow automation, and integrating LLMs into real business processes. I specialize in making incompatible systems talk to each other and building the tools that teams actually need.
+## About
 
-🌐 [doyoueven.ai](https://doyoueven.ai) | 🤖 [synapticlabs.ai](https://synapticlabs.ai)
+I design, ship and own production AI systems end to end: multi-agent orchestration, retrieval-augmented generation, MCP servers and event-driven workflow engines. Today I lead AI workflow engineering in-house, building LLM and agentic systems used across marketing, sales, customer success, finance and IT.
 
----
+I measure before I trust. Every system I ship comes with its own evals, backtests or ground-truth scoring, and I test whether AI is the right tool before building with it.
 
-## 💼 What I Can Help You With
+> [!TIP]
+> On one matching problem, a plain rule found the right record **71%** of the time at zero cost. An LLM found it **47%** of the time. So the rule does the work, and the model only settles the close calls.
 
-**Looking to automate your business or build AI-powered tools?** I work with companies and individuals to:
+## How I build AI systems
 
-- 🔄 **Workflow Automation** - Connect your tools, eliminate manual work, save hours weekly
-- 🤖 **AI Integration** - Add LLMs to your existing processes (document processing, chatbots, data extraction)
-- 🛠️ **Custom Tools & Apps** - Build internal tools, dashboards, and MVPs fast
-- 📚 **AI Training & Consulting** - Upskill your team on prompt engineering and AI workflows
+```mermaid
+flowchart LR
+    A([Problem]) --> B[Deterministic baseline]
+    B --> C{Does an LLM<br/>beat it?}
+    C -- no --> B
+    C -- yes --> D[LLM where it wins]
+    D --> E[Eval and backtest harness]
+    E --> F[Guardrails and human override]
+    F --> G[Deploy and monitor]
+    G -. new data .-> E
+```
 
-**→ [Check out my work and get in touch](https://doyoueven.ai)**
+## What I build
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🛠️ What I Work With
+**🧠 Agent orchestration**<br/>
+Teams of specialist agents with a lead that sizes work, isolates each task in its own git worktree and accepts nothing without a recorded test run.
 
-### Automation & Integration
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks-000000?style=for-the-badge&logo=webhook&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-### Data & Backend
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+**🔎 Retrieval (RAG)**<br/>
+Cited answers over document collections: boundary-aware chunking, row-aware chunking for spreadsheets, OCR for scans, vector search and incremental, atomic re-indexing.
 
-### AI & LLMs
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+**⚖️ LLM decision systems**<br/>
+Risk and classification models where an LLM makes the call and a human can always overrule it, validated on backtest harnesses across prompt versions before going live.
 
-### DevOps & Tools
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+</td>
+<td valign="top">
 
----
+**🧾 Reconciliation pipelines**<br/>
+LLM adjudication over large tabular data, scored per segment against ground truth, with byte-identical reruns and offline test suites.
 
-## 📦 Projects
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-### 🤖 AI & MCP Servers
+**⚙️ Workflow automation**<br/>
+Large n8n flows (90+ steps), Slack bots that track thread state, intake and routing pipelines into ticketing and ERP systems.
 
-| Project | Description |
-|---------|-------------|
-| [**PACT-prompt**](https://github.com/ProfSynapse/PACT-prompt) ⭐40 | Agentic coding framework for Claude Code — multi-agent orchestration with PACT methodology (Prepare, Architect, Code, Test) |
-| [**trello-mcp-server**](https://github.com/v4lheru/trello-mcp-server) ⭐19 | MCP server exposing Trello board/list/card operations as structured tools for AI assistants |
-| [**hubspot-mcp**](https://github.com/v4lheru/hubspot-mcp) | MCP server for HubSpot CRM — contacts, companies, deals, and engagements via AI natural language |
-| [**semrush-mcp**](https://github.com/ProfSynapse/semrush-mcp) | MCP server for Semrush API with Bounded Context Packs — domain analytics, keyword research, competitor analysis |
-| [**generic-mcp-template**](https://github.com/v4lheru/generic-mcp-template) ⭐5 | Starter template for building MCP servers with TypeScript SDK, Zod validation, and modular architecture |
-| **ClickUp MCP SSE Bridge** | Containerized MCP-to-SSE gateway for ClickUp, deployed on Railway for n8n workflow consumption |
+</td>
+<td valign="top">
 
-### 💬 Slack Bots & Integrations
+**🔌 MCP servers and integrations**<br/>
+Connectors that give AI assistants structured, validated access to the tools teams already use.
 
-| Project | Description |
-|---------|-------------|
-| [**mcp-slack-bot**](https://github.com/v4lheru/mcp-slack-bot) | AI Slack bot using MCP to bridge conversations with ClickUp and Supabase — GPT-4 function calling for task management |
-| [**Synaptic-Slack-Bot-v2**](https://github.com/v4lheru/Synaptic-Slack-Bot-v2) | Multi-model AI Slack bot via OpenRouter — per-channel model selection, threaded conversations, MCP function calling |
-| [**GPT-Trainer-Slack-Bot**](https://github.com/v4lheru/GPT-Trainer-Slack-Bot) | Slack bot integrating custom-trained GPT models into workspace channels with Socket Mode deployment |
-| **Slack Analytics Pipeline** | AI-powered message collection, LLM topic extraction, and automated weekly summaries with judge-model synthesis |
+</td>
+</tr>
+</table>
 
-### 📊 Dashboards & Analytics
+## Featured open source
 
-| Project | Description |
-|---------|-------------|
-| **Semrush AI Scorecard** | Executive dashboard tracking AI adoption ROI across departments — Monday.com API, React, Recharts, Google Cloud Run |
-| **Marketers Dashboard** | Applicant review system for 377+ candidates with AI-powered analysis and scoring — Next.js 15, Supabase, Railway |
-| **Product Catalog Reconciler** | Cross-platform catalog dashboard reconciling PaySol, Salesforce CPQ, and Zuora — Next.js, PostgreSQL, Terraform |
-| **BI Project Dashboard** | Agency-wide business intelligence platform — project health, financial metrics, resource allocation |
-| **Veza Supabase Dashboard** | Real-time project analytics and revenue tracking for Veza Digital agency network |
-| [**LLM-Scraping**](https://github.com/v4lheru/LLM-Scraping) | Tracks when OpenAI, Google, Anthropic, and Perplexity crawlers scrape websites — real-time dashboard with Supabase |
+<p align="center">
+  <a href="https://github.com/v4lheru/repacted-plugin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=repacted-plugin&theme=tokyonight&hide_border=true" alt="rePACTed" /></a>
+  <a href="https://github.com/Synaptic-Labs-AI/PACT-Plugin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Synaptic-Labs-AI&repo=PACT-Plugin&theme=tokyonight&hide_border=true" alt="PACT" /></a>
+  <a href="https://github.com/v4lheru/obsidian-kb-pipeline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=obsidian-kb-pipeline&theme=tokyonight&hide_border=true" alt="obsidian-kb-pipeline" /></a>
+  <a href="https://github.com/v4lheru/trello-mcp-server"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=trello-mcp-server&theme=tokyonight&hide_border=true" alt="trello-mcp-server" /></a>
+</p>
 
-### 🔧 Automation & Tools
+| Project | What it is |
+|---|---|
+| [**rePACTed**](https://github.com/v4lheru/repacted-plugin) | Claude Code plugin that turns one session into a small engineering team: a lead, specialists in isolated worktrees, evidence checks before acceptance, secret and git-safety guards, an in-repo task log and a knowledge base. Fork of PACT. |
+| [**PACT**](https://github.com/Synaptic-Labs-AI/PACT-Plugin) | Agent orchestration framework for Claude Code (Prepare, Architect, Code, Test). Contributor with 13 merged PRs; author of the Telegram bridge that lets a running agent pause and ask a human before it continues. |
+| [**obsidian-kb-pipeline**](https://github.com/v4lheru/obsidian-kb-pipeline) | Distills durable knowledge from every Claude Code session into an Obsidian wiki and feeds it back into agent memory, so each session starts smarter. |
+| [**trello-mcp-server**](https://github.com/v4lheru/trello-mcp-server) | MCP server giving AI assistants structured read and write access to Trello. 14 forks, outside contributors. |
 
-| Project | Description |
-|---------|-------------|
-| **Brand Audit Engine** | AI competitive intelligence — analyzes 12 data modules (social sentiment, SEO, market share) with automated reports |
-| **SEO Content Pipeline** | Keyword-to-article automation using Ahrefs, Claude, Perplexity AI, and Supabase Edge Functions |
-| [**universal-web-crawler**](https://github.com/v4lheru/universal-web-crawler) | Web crawler with 4 fallback methods (HTTP, proxy, Wayback Machine, Puppeteer) and intelligent content extraction |
-| **Keepa Bestseller Tracking** | Amazon product monitoring via Keepa API — hourly ASIN checks, Slack alerts, historical analytics with FastAPI |
-| **Nomadz Meeting Bot** | Auto-joins Google Calendar meetings, records, transcribes, and uploads to Google Drive with Slack notifications |
-| [**linkedin-comments-telegram**](https://github.com/v4lheru/linkedin-comments-telegram) | Monitors LinkedIn post engagement and forwards to Telegram for real-time notification |
-| **Vendor Check** | Treasury tool validating international bank details (IBAN, SWIFT) for 20+ countries — React, Express, Terraform |
-| **Ironclad Contract Extractor** | GPT-4 powered extraction of payment terms, clauses, and amounts from legal documents to structured CSV |
+<details>
+<summary><b>More projects</b></summary>
+<br/>
 
-### 🌐 Web Apps & Client Work
+| Project | What it is |
+|---|---|
+| [**generic-mcp-template**](https://github.com/v4lheru/generic-mcp-template) | TypeScript starter for MCP servers with Zod validation and a modular tool layout. |
+| [**hubspot-mcp**](https://github.com/v4lheru/hubspot-mcp) | MCP server for HubSpot CRM: contacts, companies, deals and engagements. |
+| [**LLM-Scraping**](https://github.com/v4lheru/LLM-Scraping) | Tracks when OpenAI, Google, Anthropic and Perplexity crawlers hit a site, with a live dashboard. |
+| [**universal-web-crawler**](https://github.com/v4lheru/universal-web-crawler) | Crawler with four fallback strategies: HTTP, proxy, Wayback Machine and Puppeteer. |
+| [**Synaptic-Slack-Bot-v2**](https://github.com/v4lheru/Synaptic-Slack-Bot-v2) | Multi-model Slack bot via OpenRouter with per-channel model selection and threaded conversations. |
+| [**linkedin-comments-telegram**](https://github.com/v4lheru/linkedin-comments-telegram) | Watches LinkedIn post engagement and forwards it to Telegram in real time. |
+| [**n8n-obsidian**](https://github.com/v4lheru/n8n-obsidian) | n8n to Obsidian bridge for automated knowledge management. |
+| [**reddit-post-fetcher**](https://github.com/v4lheru/reddit-post-fetcher) | Reddit API client with OAuth and rate-limit handling. |
 
-| Project | Description |
-|---------|-------------|
-| **Semrush Content Add-on** | Google Docs add-on scoring content against brand guidelines with AI rewrite suggestions |
-| [**doyoueven-ai**](https://github.com/v4lheru/doyoueven-ai) | My website |
-| **Social Media Hub** | Multi-platform content management with automated posting workflows and engagement tracking |
-| **Team Canvas** | Collaborative team alignment tool using the Team Canvas methodology — real-time Supabase sessions |
-| [**ParkourSC-Email**](https://github.com/v4lheru/ParkourSC-Email) | React email template generator for release train communications — Material-UI, one-click generation |
-| **Webflow ROI Calculator** | Embeddable ROI calculator widget for Webflow migrations — cost savings and timeline projections |
-| **Bolt Brief Monday** | Project brief generator integrated with Monday.com — React, Tailwind CSS, Docker |
+</details>
 
-### 🔬 Data & Research
+## Tech stack
 
-| Project | Description |
-|---------|-------------|
-| **Reddit Monitor** | Automated Reddit engagement platform — thread identification, AI response generation, scheduling analytics |
-| **Web3 Founder Bot** | AI social media automation for crypto founders — engagement-optimized content aligned with market trends |
-| **LinkedIn Audience Mapper** | Playwright + Puppeteer tools for mapping influencer audiences by professional role — batch processing with anti-detection |
-| [**reddit-post-fetcher**](https://github.com/v4lheru/reddit-post-fetcher) | Reddit API integration with OAuth, rate limit management, and structured data collection |
-| [**n8n-obsidian**](https://github.com/v4lheru/n8n-obsidian) | n8n-to-Obsidian bridge for automated knowledge management workflows |
-| **Procraft** | AI document analysis with Pinecone, OpenAI embeddings, LangChain, and MongoDB |
-| [**HackathonPAII**](https://github.com/v4lheru/HackathonPAII) | Hackathon AI prototype — rapid-built Express app with AI-powered interactions |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,nodejs,tailwind&theme=dark" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,redis,docker,kubernetes,terraform,gcp,githubactions,gitlab,obsidian&theme=dark" alt="Data and infrastructure" />
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
+</p>
 
-## 📊 GitHub Stats
+<details>
+<summary><b>Full skills list</b></summary>
+<br/>
 
-![Uros's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=v4lheru&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=v4lheru&layout=compact&theme=radical)
+| Area | Tools |
+|---|---|
+| Agents and orchestration | Claude Code, multi-agent orchestration, tool use, MCP servers, n8n (self-hosted, queue mode), structured outputs |
+| Models and retrieval | Claude, OpenAI, Gemini and Vertex AI, embeddings, BigQuery vector search, pgvector |
+| Evaluation | eval and backtest harnesses over versioned prompts, ground-truth scoring, guardrail tests, pytest, Vitest |
+| Languages and frameworks | Python, TypeScript, SQL, FastAPI, Next.js, React |
+| Data and infrastructure | PostgreSQL, BigQuery, Supabase, Docker, Kubernetes and Helm, Terraform, GitLab CI, GitHub Actions, Railway |
+| Integrations | Slack, Jira, CRMs, ERPs, Google Workspace, Monday.com, Apify |
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=v4lheru&theme=redical)
+</details>
 
----
+## GitHub activity
 
-## 📃 Certifications
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=v4lheru&theme=tokyonight" alt="Contribution graph" />
+</p>
 
-- **USAII® Certified Artificial Intelligence Scientist (CAIS™)**
-- **Business Analysis Fundamentals (ECBA, CCBA, CBAP endorsed)**
-- **Strategic Integration of AI in Business Domains (Yeshiva University)**
-- **GitHub Certification (Foundations & GitHub Actions)**
-- **PCEP™ – Certified Entry-Level Python Programmer**
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=v4lheru&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v4lheru&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
----
+## Speaking and teaching
 
-## 👥 Teaching & Community
+| | |
+|---|---|
+| 🎤 **DSC Europe 26** | *Switching Into AI and Automation: A Beginner's Roadmap* |
+| 🎤 **Spotlight 2026** | *Build the Marketing Tool You Wish Existed* |
+| 🎤 **Winter Analytics Summit 2026** | *AI for Data Analysts* |
+| 🎤 **DSC Europe 25** | *The Reality of AI in Marketing* |
+| 🎓 **[Uprighted](https://www.uprighted.com/)** | Teaching Assistant, AI Prompt Engineering and Agentic Workflows (2025 to present) |
+| 🎓 **Uplimit** | Teaching Assistant, AI and Machine Learning |
+| 🎓 **Mindstudio Academy** | Head of Assessment |
 
-- **[Uprighted](https://www.uprighted.com/) — Teaching Assistant**
-  Guiding students through tech career transitions with hands-on mentorship.
+**Certifications:** USAII Certified Artificial Intelligence Scientist · GitHub Foundations and GitHub Actions · PCEP Python · Strategic Integration of AI in Business (Yeshiva University)
 
-- **Mindstudio Academy — Head of Assessment**
-  Built evaluation frameworks for AI/no-code courses, ensuring current industry alignment.
+<div align="center">
 
-- **Uplimit — Teaching Assistant (AI Courses)**
-  Helped students navigate advanced AI and ML concepts, bridging theory with real-world implementations.
+<sub>Open to interesting AI engineering problems. Reach me on <a href="https://www.linkedin.com/in/pesicuros">LinkedIn</a> or at <a href="https://doyoueven.ai">doyoueven.ai</a>.</sub>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d97757,50:6d28d9,100:0f172a&height=110&section=footer" width="100%" alt="" />
 
-## 📫 Let's Talk
-
-**Have a project in mind? Need automation or AI help?**
-
-- 🌐 **Website**: [doyoueven.ai](https://doyoueven.ai)
-- 📧 **Email**: [pesic.uros@yahoo.com](mailto:pesic.uros@yahoo.com)
-- 💼 **LinkedIn**: [linkedin.com/in/pesicuros](https://www.linkedin.com/in/pesicuros)
-
-> *I'm always open to interesting projects, consulting work, or just a good conversation about AI and automation. Don't be a stranger.*
+</div>
