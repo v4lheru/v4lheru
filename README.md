@@ -19,9 +19,6 @@ I design, ship and own production AI systems end to end: multi-agent orchestrati
 
 I measure before I trust. Every system I ship comes with its own evals, backtests or ground-truth scoring, and I test whether AI is the right tool before building with it.
 
-> [!TIP]
-> On one matching problem, a plain rule found the right record **71%** of the time at zero cost. An LLM found it **47%** of the time. So the rule does the work, and the model only settles the close calls.
-
 ## 🚀 Currently building: Syntunia
 
 <table>
@@ -111,10 +108,10 @@ Connectors that give AI assistants structured, validated access to the tools tea
 ## Featured open source
 
 <p align="center">
-  <a href="https://github.com/v4lheru/repacted-plugin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=repacted-plugin&theme=tokyonight&hide_border=true" alt="rePACTed" /></a>
-  <a href="https://github.com/Synaptic-Labs-AI/PACT-Plugin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Synaptic-Labs-AI&repo=PACT-Plugin&theme=tokyonight&hide_border=true" alt="PACT" /></a>
-  <a href="https://github.com/v4lheru/obsidian-kb-pipeline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=obsidian-kb-pipeline&theme=tokyonight&hide_border=true" alt="obsidian-kb-pipeline" /></a>
-  <a href="https://github.com/v4lheru/trello-mcp-server"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=trello-mcp-server&theme=tokyonight&hide_border=true" alt="trello-mcp-server" /></a>
+  <a href="https://github.com/v4lheru/repacted-plugin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=repacted-plugin&theme=tokyonight&hide_border=true&description_lines_count=3" alt="rePACTed" /></a>
+  <a href="https://github.com/Synaptic-Labs-AI/PACT-Plugin"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Synaptic-Labs-AI&repo=PACT-Plugin&theme=tokyonight&hide_border=true&description_lines_count=3" alt="PACT" /></a>
+  <a href="https://github.com/v4lheru/obsidian-kb-pipeline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=obsidian-kb-pipeline&theme=tokyonight&hide_border=true&description_lines_count=3" alt="obsidian-kb-pipeline" /></a>
+  <a href="https://github.com/v4lheru/trello-mcp-server"><img src="https://github-readme-stats.vercel.app/api/pin/?username=v4lheru&repo=trello-mcp-server&theme=tokyonight&hide_border=true&description_lines_count=3" alt="trello-mcp-server" /></a>
 </p>
 
 | Project | What it is |
